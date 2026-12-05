@@ -1,0 +1,21 @@
+{
+  "api_version": "1.0",
+  "snapshot_id": "540e380ce54de2d258f9",
+  "generated_at": "2026-12-05T14:03:33.472393Z",
+  "retention_days": 5,
+  "timezone": "Asia/Shanghai",
+  "window_start": "2026-12-01",
+  "window_end": "2026-12-05",
+  "feeds_endpoint": "./feeds.json",
+  "articles_endpoint": "./articles.json",
+  "files": {
+    "feeds.json": {
+      "bytes": 146287,
+      "sha256": "5c3833c49c8bbf20630c0dc6d30b290e8e8f138bec1b310afe6555e39ff831d0"
+    },
+    "articles.json": {
+      "bytes": 6041005,
+      "sha256": "01bcb969ad4fe6545a8f1a4bc5bbf37abe2f209c6b2dcd295e5bb68825f68507"
+    }
+  }
+}
