@@ -1,0 +1,11 @@
+{
+  "api_version": "1.0",
+  "snapshot_id": "86f0e0945ee0a10b7cf7",
+  "generated_at": "2026-12-12T14:04:16.002605Z",
+  "snapshot_endpoint": "./snapshots/86f0e0945ee0a10b7cf7/manifest.json",
+  "retention_days": 5,
+  "minimum_articles_per_source": 0,
+  "timezone": "Asia/Shanghai",
+  "window_start": "2026-12-08",
+  "window_end": "2026-12-12"
+}
