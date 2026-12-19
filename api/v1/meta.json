@@ -1,0 +1,13 @@
+{
+  "api_version": "1.0",
+  "generated_at": "2026-12-19T14:02:52.723297Z",
+  "snapshot_id": "4536c39974c47b8e38a3",
+  "snapshot_endpoint": "./snapshots/4536c39974c47b8e38a3/manifest.json",
+  "feeds_endpoint": "./feeds.json",
+  "articles_endpoint": "./articles.json",
+  "retention_days": 30,
+  "minimum_articles_per_source": 5,
+  "sources_endpoint": "./sources.json",
+  "code_revision": "e8742890e6670057ef7b99892609813453a09909",
+  "source_revision": "e8742890e6670057ef7b99892609813453a09909"
+}
