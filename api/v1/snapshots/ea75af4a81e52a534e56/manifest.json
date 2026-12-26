@@ -1,0 +1,17 @@
+{
+  "api_version": "1.0",
+  "snapshot_id": "ea75af4a81e52a534e56",
+  "generated_at": "2026-12-26T22:02:44.571735Z",
+  "feeds_endpoint": "./feeds.json",
+  "articles_endpoint": "./articles.json",
+  "files": {
+    "feeds.json": {
+      "bytes": 143898,
+      "sha256": "d765aa07fe51392f44e764789882f6cc8a121d6655864366a1b26ce517cbd29d"
+    },
+    "articles.json": {
+      "bytes": 32295869,
+      "sha256": "cd039b81fb96713c611124a83f8b175794c7e395b44a91ef406cb495f0d59b0c"
+    }
+  }
+}
